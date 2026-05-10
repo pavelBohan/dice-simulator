@@ -1,0 +1,12 @@
+**/.dockerignore
+**/.git
+**/.vs
+**/bin
+**/obj
+**/publish
+*.user
+*.suo
+*.dll
+*.exe
+appsettings*.json
+!appsettings.json
